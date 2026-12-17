@@ -46,7 +46,7 @@ git clone https://github.com/Capstone-Project-Stray2stay/stray2stay_frontend.git
 
 The trained models (~1 GB) are too large for GitHub.
 
-1. Download **models.zip** from Google Drive: **[models.zip](GOOGLE_DRIVE_LINK_HERE)**
+1. Download **models.zip** from Google Drive: **[models.zip](https://drive.google.com/file/d/17sie4N02T5oR4ERdrwgPTjjE7GkyOHLa/view?usp=sharing)**
 2. Extract it into `stray2stay_ai_backend/app/` so the folders look like this:
 
 ```
