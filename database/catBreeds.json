@@ -1,0 +1,388 @@
+[
+  {
+    "breedName": "American Curl",
+    "personality": "Friendly, Playful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Orange",
+        "link": ""
+      },
+      {
+        "color": "Gray",
+        "link": ""
+      },
+      {
+        "color": "Calico",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "American Shorthair",
+    "personality": "Friendly, Playful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "Silver Tabby",
+        "link": ""
+      },
+      {
+        "color": "Brown Tabby",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Gray",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Bengal",
+    "personality": "Energetic, Playful, Smart",
+    "possibleColors": [
+      {
+        "color": "Brown Spotted",
+        "link": ""
+      },
+      {
+        "color": "Snow",
+        "link": ""
+      },
+      {
+        "color": "Silver",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Bombay",
+    "personality": "Friendly, Playful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "Black",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "British Shorthair",
+    "personality": "Friendly, Playful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "Blue",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Cream",
+        "link": ""
+      },
+      {
+        "color": "Silver Tabby",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Domestic Short Hair",
+    "personality": "Friendly, Playful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Orange",
+        "link": ""
+      },
+      {
+        "color": "Gray",
+        "link": ""
+      },
+      {
+        "color": "Brown Tabby",
+        "link": ""
+      },
+      {
+        "color": "Calico",
+        "link": ""
+      },
+      {
+        "color": "Tuxedo",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Exotic Shorthair",
+    "personality": "Friendly, Playful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Blue",
+        "link": ""
+      },
+      {
+        "color": "Cream",
+        "link": ""
+      },
+      {
+        "color": "Orange",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Khao Manee",
+    "personality": "Friendly, Playful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Konja",
+    "personality": "Friendly, Playful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "Black",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Korat",
+    "personality": "Friendly, Playful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "Blue",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Maine Coon",
+    "personality": "Friendly, Playful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "Brown Tabby",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Red",
+        "link": ""
+      },
+      {
+        "color": "Silver",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Norwegian Forest",
+    "personality": "Friendly, Playful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "Brown Tabby",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Silver",
+        "link": ""
+      },
+      {
+        "color": "Calico",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Persian",
+    "personality": "Quiet, Peaceful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Cream",
+        "link": ""
+      },
+      {
+        "color": "Blue",
+        "link": ""
+      },
+      {
+        "color": "Orange",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Ragdoll",
+    "personality": "Affectionate, Quiet, Peaceful",
+    "possibleColors": [
+      {
+        "color": "Seal Point",
+        "link": ""
+      },
+      {
+        "color": "Blue Point",
+        "link": ""
+      },
+      {
+        "color": "Chocolate Point",
+        "link": ""
+      },
+      {
+        "color": "Lilac Point",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Russian Blue",
+    "personality": "Shy, Quiet, Smart",
+    "possibleColors": [
+      {
+        "color": "Blue",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Scottish Fold",
+    "personality": "Friendly, Playful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Gray",
+        "link": ""
+      },
+      {
+        "color": "Cream",
+        "link": ""
+      },
+      {
+        "color": "Brown Tabby",
+        "link": ""
+      },
+      {
+        "color": "Calico",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Siamese",
+    "personality": "Smart, Affectionate, Playful",
+    "possibleColors": [
+      {
+        "color": "Seal Point",
+        "link": ""
+      },
+      {
+        "color": "Blue Point",
+        "link": ""
+      },
+      {
+        "color": "Chocolate Point",
+        "link": ""
+      },
+      {
+        "color": "Lilac Point",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Sphynx",
+    "personality": "Affectionate, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Pink",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Gray",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Suphalak",
+    "personality": "Friendly, Playful, Affectionate",
+    "possibleColors": [
+      {
+        "color": "Copper Brown",
+        "link": ""
+      }
+    ]
+  }
+]

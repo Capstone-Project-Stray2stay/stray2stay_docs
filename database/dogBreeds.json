@@ -1,0 +1,888 @@
+[
+  {
+    "breedName": "Airedale",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Black and Tan",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "American Spaniel",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Brown",
+        "link": ""
+      },
+      {
+        "color": "Liver",
+        "link": ""
+      },
+      {
+        "color": "Chocolate",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Bangkaew",
+    "personality": "Smart, Independent, Energetic",
+    "possibleColors": [
+      {
+        "color": "White and Brown",
+        "link": ""
+      },
+      {
+        "color": "White and Black",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Basenji",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Red and White",
+        "link": ""
+      },
+      {
+        "color": "Black and White",
+        "link": ""
+      },
+      {
+        "color": "Tricolor",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Basset",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Tricolor",
+        "link": ""
+      },
+      {
+        "color": "Red and White",
+        "link": ""
+      },
+      {
+        "color": "Lemon and White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Beagle",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Tricolor",
+        "link": ""
+      },
+      {
+        "color": "Red and White",
+        "link": ""
+      },
+      {
+        "color": "Lemon and White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Bearded Collie",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Gray",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Brown",
+        "link": ""
+      },
+      {
+        "color": "Fawn",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Bichon Frise",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Blenheim",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Red and White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Border Collie",
+    "personality": "Smart, Energetic, Playful",
+    "possibleColors": [
+      {
+        "color": "Black and White",
+        "link": ""
+      },
+      {
+        "color": "Red and White",
+        "link": ""
+      },
+      {
+        "color": "Tricolor",
+        "link": ""
+      },
+      {
+        "color": "Blue Merle",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Boston Terrier",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Black and White",
+        "link": ""
+      },
+      {
+        "color": "Brindle and White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Boxer",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Fawn",
+        "link": ""
+      },
+      {
+        "color": "Brindle",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Bull Terrier",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Brindle",
+        "link": ""
+      },
+      {
+        "color": "Red",
+        "link": ""
+      },
+      {
+        "color": "Tricolor",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Bulldog",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Fawn",
+        "link": ""
+      },
+      {
+        "color": "Brindle",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Red",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Cairn",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Wheaten",
+        "link": ""
+      },
+      {
+        "color": "Gray",
+        "link": ""
+      },
+      {
+        "color": "Brindle",
+        "link": ""
+      },
+      {
+        "color": "Red",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Chihuahua",
+    "personality": "Anxious, Affectionate, Playful",
+    "possibleColors": [
+      {
+        "color": "Fawn",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Chocolate",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Cream",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Chow",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Red",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Blue",
+        "link": ""
+      },
+      {
+        "color": "Cream",
+        "link": ""
+      },
+      {
+        "color": "Cinnamon",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Cockapoo",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Apricot",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Cream",
+        "link": ""
+      },
+      {
+        "color": "Chocolate",
+        "link": ""
+      },
+      {
+        "color": "Red",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Cocker",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Golden",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Chocolate",
+        "link": ""
+      },
+      {
+        "color": "Red",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Collie",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Sable and White",
+        "link": ""
+      },
+      {
+        "color": "Tricolor",
+        "link": ""
+      },
+      {
+        "color": "Blue Merle",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Corgi",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Red and White",
+        "link": ""
+      },
+      {
+        "color": "Sable",
+        "link": ""
+      },
+      {
+        "color": "Tricolor",
+        "link": ""
+      },
+      {
+        "color": "Fawn",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Dalmation",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "White with Black Spots",
+        "link": ""
+      },
+      {
+        "color": "White with Liver Spots",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Doberman",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Black and Tan",
+        "link": ""
+      },
+      {
+        "color": "Red and Tan",
+        "link": ""
+      },
+      {
+        "color": "Blue and Tan",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "French Bulldog",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Fawn",
+        "link": ""
+      },
+      {
+        "color": "Brindle",
+        "link": ""
+      },
+      {
+        "color": "Cream",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Blue",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "German Shepherd",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Black and Tan",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Sable",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Golden Retriever",
+    "personality": "Friendly, Affectionate, Playful",
+    "possibleColors": [
+      {
+        "color": "Golden",
+        "link": ""
+      },
+      {
+        "color": "Light Golden",
+        "link": ""
+      },
+      {
+        "color": "Dark Golden",
+        "link": ""
+      },
+      {
+        "color": "Cream",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Greyhound",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Gray",
+        "link": ""
+      },
+      {
+        "color": "Fawn",
+        "link": ""
+      },
+      {
+        "color": "Brindle",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Japanese Spaniel",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Black and White",
+        "link": ""
+      },
+      {
+        "color": "Red and White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Labradoodle",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Cream",
+        "link": ""
+      },
+      {
+        "color": "Apricot",
+        "link": ""
+      },
+      {
+        "color": "Chocolate",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Red",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Labrador",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Yellow",
+        "link": ""
+      },
+      {
+        "color": "Chocolate",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Lhasa",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Golden",
+        "link": ""
+      },
+      {
+        "color": "Cream",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Gray",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Maltese",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Pekinese",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Fawn",
+        "link": ""
+      },
+      {
+        "color": "Red",
+        "link": ""
+      },
+      {
+        "color": "Cream",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Pit Bull",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Blue",
+        "link": ""
+      },
+      {
+        "color": "Brindle",
+        "link": ""
+      },
+      {
+        "color": "Fawn",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Red",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Pomeranian",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Orange",
+        "link": ""
+      },
+      {
+        "color": "Cream",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Sable",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Poodle",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "White",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Apricot",
+        "link": ""
+      },
+      {
+        "color": "Brown",
+        "link": ""
+      },
+      {
+        "color": "Gray",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Pug",
+    "personality": "Affectionate, Peaceful, Friendly",
+    "possibleColors": [
+      {
+        "color": "Fawn",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Rhodesian",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Red Wheaten",
+        "link": ""
+      },
+      {
+        "color": "Light Wheaten",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Rottweiler",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Black and Tan",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Schnauzer",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Salt and Pepper",
+        "link": ""
+      },
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Black and Silver",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Scotch Terrier",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Black",
+        "link": ""
+      },
+      {
+        "color": "Wheaten",
+        "link": ""
+      },
+      {
+        "color": "Brindle",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Shiba Inu",
+    "personality": "Independent, Smart, Quiet",
+    "possibleColors": [
+      {
+        "color": "Red",
+        "link": ""
+      },
+      {
+        "color": "Black and Tan",
+        "link": ""
+      },
+      {
+        "color": "Cream",
+        "link": ""
+      },
+      {
+        "color": "Sesame",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Shih Tzu",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "White and Gold",
+        "link": ""
+      },
+      {
+        "color": "Black and White",
+        "link": ""
+      },
+      {
+        "color": "Gold",
+        "link": ""
+      },
+      {
+        "color": "Brindle",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Siberian Husky",
+    "personality": "Energetic, Independent, Playful",
+    "possibleColors": [
+      {
+        "color": "Black and White",
+        "link": ""
+      },
+      {
+        "color": "Gray and White",
+        "link": ""
+      },
+      {
+        "color": "Red and White",
+        "link": ""
+      },
+      {
+        "color": "White",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "breedName": "Yorkie",
+    "personality": "Friendly, Playful, Energetic",
+    "possibleColors": [
+      {
+        "color": "Black and Tan",
+        "link": ""
+      },
+      {
+        "color": "Blue and Tan",
+        "link": ""
+      }
+    ]
+  }
+]
